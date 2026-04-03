@@ -3,7 +3,7 @@
   "private": true,
   "devDependencies": {
     "@babel/core": "^7.7.0",
-    "@storybook/vue": "^5.2.5",
+    "@storybook/vue": "^7.6.24",
     "@vue/cli": "^4.0.5",
     "@vue/cli-service": "^4.0.5",
     "babel-loader": "^8.0.6",
